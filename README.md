@@ -1,4 +1,8 @@
-## Hi there 👋
+## Olá, seja bem vinde
+- Estudante de Sistemas de Informação na USP - Each
+- 24 anos
+- Estudioso
+- Linguagens que já utilizei em vida(não significa que eu me lembre):C, C++, C#, PHP, Python, Julia 
 
 <!--
 **SouOPiu/SouOPiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
